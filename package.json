@@ -1,0 +1,13 @@
+{
+  "name": "pizza-delivery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pizza Delivery App - Complete Intro to React v9 project",
+  "scripts": {
+    "install:all": "cd pizza-server-app && npm install && cd ../pizza-client-app && npm install",
+    "dev:server": "cd pizza-server-app && npm run dev",
+    "dev:client": "cd pizza-client-app && npm run dev",
+    "start:server": "cd pizza-server-app && npm start",
+    "build:client": "cd pizza-client-app && npm run build"
+  }
+}
