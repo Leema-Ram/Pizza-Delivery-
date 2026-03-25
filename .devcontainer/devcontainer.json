@@ -1,0 +1,25 @@
+{
+  "name": "Pizza Delivery App",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [3000, 5173],
+  "portsAttributes": {
+    "5173": {
+      "label": "Pizza Client App",
+      "onAutoForward": "openBrowser"
+    },
+    "3000": {
+      "label": "Pizza API Server",
+      "onAutoForward": "silent"
+    }
+  },
+  "postCreateCommand": "cd pizza-server-app && npm install && cd ../pizza-client-app && npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss"
+      ]
+    }
+  }
+}
